@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(connectfour LANGUAGES CXX)
+project(connectfour LANGUAGES C CXX)
 
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 set(CMAKE_CXX_STANDARD 17)
@@ -10,8 +10,12 @@ find_package(glfw3 REQUIRED)
 
 add_executable(${PROJECT_NAME}
     src/main.cpp
-    src/render/Render.cpp
-    src/render/RenderException.cpp
+    src/Render/Render.cpp
+    src/Render/RenderInputs.cpp
+    src/Render/RenderUtils.cpp
+    src/Render/RenderException.cpp
+    src/Render/Shaders/Shaders.cpp
+    src/Render/Shaders/ShadersException.cpp
     glad/src/glad.c
 )
 
